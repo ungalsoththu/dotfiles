@@ -1,0 +1,84 @@
+# Dotfiles Repository
+
+# Backups
+*.bak
+*~
+backup/
+*.backup
+
+# Symlinks created by install.sh (these are managed, not committed)
+.bashrc
+.zshrc
+.gitconfig
+.gitconfig_codespaces
+.vimrc
+.tmux.conf
+.gitignore_global
+.bash_profile
+.profile
+
+# Vim
+*.swp
+*.swo
+.netrwhist
+vim/view/
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# IDE
+.idea/
+*.sublime-*
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# AI CLI caches
+.ai-cli-cache/
+.claude_cache/
+.aider.cache/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Generated files
+tags
+TAGS
